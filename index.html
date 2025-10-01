@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+		<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+		<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+		<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+		<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+
+		<head>
+			<meta charset="utf-8">
+			<meta http-equiv="X-UA-Compatible" content="IE=edge">
+			<title>Cine Teatro Valle Viejo</title>
+			<meta name="keywords" content="fullscreen image, grid layout, flexbox grid, transition" />
+			<meta name="author" content="Esteban Guzzo" />
+			<meta name="viewport" content="width=device-width, initial-scale=1">
+
+			<!-- LOAD JQUERY LIBRARY -->
+			<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.js"></script>
+			
+			<!-- LOADING FONTS AND ICONS -->
+			<link href="https://fonts.googleapis.com/css?family=Roboto:400&display=swap" rel="stylesheet" property="stylesheet" media="all" type="text/css" >
+
+			
+			<link rel="stylesheet" type="text/css" href="fonts/pe-icon-7-stroke/css/pe-icon-7-stroke.css">
+			<link rel="stylesheet" type="text/css" href="fonts/font-awesome/css/font-awesome.css">
+			
+			<!-- REVOLUTION STYLE SHEETS -->
+			<link rel="stylesheet" type="text/css" href="css/rs6.css">
+			<!-- REVOLUTION LAYERS STYLES -->
+						<!-- REVOLUTION JS FILES -->
+			
+		<script>
+			window.RS_MODULES = window.RS_MODULES || {};
+			window.RS_MODULES.modules = window.RS_MODULES.modules || {};
+			window.RS_MODULES.waiting = window.RS_MODULES.waiting || [];
+			window.RS_MODULES.defered = true;
+			window.RS_MODULES.moduleWaiting = window.RS_MODULES.moduleWaiting || {};
+			window.RS_MODULES.type = 'compiled';
+		</script>
+					<script src="js/rbtools.min.js"></script>
+							<script src="js/rs6.min.js"></script>
+							
+			<script>function setREVStartSize(e){
+			//window.requestAnimationFrame(function() {
+				window.RSIW = window.RSIW===undefined ? window.innerWidth : window.RSIW;
+				window.RSIH = window.RSIH===undefined ? window.innerHeight : window.RSIH;
+				try {
+					var pw = document.getElementById(e.c).parentNode.offsetWidth,
+						newh;
+					pw = pw===0 || isNaN(pw) || (e.l=="fullwidth" || e.layout=="fullwidth") ? window.RSIW : pw;
+					e.tabw = e.tabw===undefined ? 0 : parseInt(e.tabw);
+					e.thumbw = e.thumbw===undefined ? 0 : parseInt(e.thumbw);
+					e.tabh = e.tabh===undefined ? 0 : parseInt(e.tabh);
+					e.thumbh = e.thumbh===undefined ? 0 : parseInt(e.thumbh);
+					e.tabhide = e.tabhide===undefined ? 0 : parseInt(e.tabhide);
+					e.thumbhide = e.thumbhide===undefined ? 0 : parseInt(e.thumbhide);
+					e.mh = e.mh===undefined || e.mh=="" || e.mh==="auto" ? 0 : parseInt(e.mh,0);
+					if(e.layout==="fullscreen" || e.l==="fullscreen")
+						newh = Math.max(e.mh,window.RSIH);
+					else{
+						e.gw = Array.isArray(e.gw) ? e.gw : [e.gw];
+						for (var i in e.rl) if (e.gw[i]===undefined || e.gw[i]===0) e.gw[i] = e.gw[i-1];
+						e.gh = e.el===undefined || e.el==="" || (Array.isArray(e.el) && e.el.length==0)? e.gh : e.el;
+						e.gh = Array.isArray(e.gh) ? e.gh : [e.gh];
+						for (var i in e.rl) if (e.gh[i]===undefined || e.gh[i]===0) e.gh[i] = e.gh[i-1];
+											
+						var nl = new Array(e.rl.length),
+							ix = 0,
+							sl;
+						e.tabw = e.tabhide>=pw ? 0 : e.tabw;
+						e.thumbw = e.thumbhide>=pw ? 0 : e.thumbw;
+						e.tabh = e.tabhide>=pw ? 0 : e.tabh;
+						e.thumbh = e.thumbhide>=pw ? 0 : e.thumbh;
+						for (var i in e.rl) nl[i] = e.rl[i]<window.RSIW ? 0 : e.rl[i];
+						sl = nl[0];
+						for (var i in nl) if (sl>nl[i] && nl[i]>0) { sl = nl[i]; ix=i;}
+						var m = pw>(e.gw[ix]+e.tabw+e.thumbw) ? 1 : (pw-(e.tabw+e.thumbw)) / (e.gw[ix]);
+						newh =  (e.gh[ix] * m) + (e.tabh + e.thumbh);
+					}
+					var el = document.getElementById(e.c);
+					if (el!==null && el) el.style.height = newh+"px";
+					el = document.getElementById(e.c+"_wrapper");
+					if (el!==null && el) {
+						el.style.height = newh+"px";
+						el.style.display = "block";
+					}
+				} catch(e){
+					console.log("Failure at Presize of Slider:" + e)
+				}
+			//});
+		  };</script>
+
+			
+		</head>
+		
+		<body style="margin: 0px;">
+		
+
+			<!-- START Cine Teatro App REVOLUTION SLIDER 6.6.20 --><p class="rs-p-wp-fix"></p>
+			<rs-module-wrap id="rev_slider_21_1_wrapper" data-alias="cine-teatro" data-source="gallery" style="visibility:hidden;background:transparent;padding:0;">
+				<rs-module id="rev_slider_21_1" style="" data-version="6.6.20">
+					<rs-slides style="overflow: hidden; position: absolute;">
+						<rs-slide style="position: absolute;" data-key="rs-78" data-title="inicio" data-in="o:0;" data-out="a:false;">
+							<img src="assets/transparent.png" alt="inicio" title="Mesa de trabajo 1" width="1080" height="1920" class="rev-slidebg tp-rs-img" data-bg="c:#3c6bbf;" data-no-retina>
+<!--
+							--><rs-layer
+								id="slider-21-slide-78-layer-1" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="x:l,l,l,c;xo:1452px,1452px,1452px,-2px;y:t,t,t,b;yo:876px,876px,876px,100px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:309px,309px,309px,291px;h:137px,137px,137px,129px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:7;"
+							><img src="assets/logocineteatro.png" alt="" class="tp-rs-img" width="294" height="130" data-no-retina> 
+							</rs-layer><!--
+
+							--><rs-layer
+								id="slider-21-slide-78-layer-2" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="x:l,l,l,c;xo:-12px,-12px,-12px,-360px;y:t,t,t,b;yo:650px,650px,650px,-22px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:374px,374px,374px,387px;h:456px,456px,456px,471px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:8;"
+							><img src="assets/klipartz.com-5-copia-4.png" alt="" class="tp-rs-img" width="353" height="430" data-no-retina> 
+							</rs-layer><!--
+
+							--><rs-layer
+								id="slider-21-slide-78-layer-3" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="xo:1722px,1722px,1722px,908px;yo:458px,458px,458px,972px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:199px,199px,199px,176px;h:566px,566px,566px,501px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:9;"
+							><img src="assets/Capa-8-copia-4.png" alt="" class="tp-rs-img" width="176" height="501" data-no-retina> 
+							</rs-layer><!--
+
+							--><rs-layer
+								id="slider-21-slide-78-layer-4" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="xo:1634px,1634px,1634px,864px;yo:76px,76px,76px,696px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:310px,310px,310px,222px;h:502px,502px,502px,360px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:10;"
+							><img src="assets/klipartz.com-5-copia-5.png" alt="" class="tp-rs-img" width="208" height="337" data-no-retina> 
+							</rs-layer><!--
+
+							--><rs-layer
+								id="slider-21-slide-78-layer-5" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="xo:-8px,-8px,-8px,-74px;yo:-12px,-12px,-12px,118px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:348px,348px,348px,250px;h:424px,424px,424px,305px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:11;"
+							><img src="assets/klipartz.com-5-copia-4-1.png" alt="" class="tp-rs-img" width="353" height="430" data-no-retina> 
+							</rs-layer><!--
+
+							--><rs-layer
+								id="slider-21-slide-78-layer-6" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="xo:672px,672px,672px,184px;yo:243px,243px,243px,452px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:213px,213px,213px,304px;h:233px,233px,233px,333px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:12;"
+							><img src="assets/Capa-4.png" alt="" class="tp-rs-img" width="292" height="320" data-no-retina> 
+							</rs-layer><!--
+
+							--><rs-layer
+								id="slider-21-slide-78-layer-7" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="x:c;xo:0,0,0,-16px;yo:317px,317px,317px,1318px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:50px,50px,50px,30px;h:84px,84px,84px,50px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:13;"
+							><img src="assets/flecha.png" alt="" class="tp-rs-img" width="28" height="47" data-no-retina> 
+							</rs-layer><!--
+
+							--><rs-layer
+								id="slider-21-slide-78-layer-8" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="x:c;xo:182px,182px,182px,137px;y:m;yo:-182px,-182px,-182px,-350px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:230px,230px,230px,215px;h:158px,158px,158px,147px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:14;"
+							><img src="assets/TOY-STORY-17_30-HS-ATP.png" alt="" class="tp-rs-img" width="216" height="148" data-no-retina> 
+							</rs-layer><!--
+
+							--><rs-layer
+								id="slider-21-slide-78-layer-10" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="xo:672px,672px,672px,186px;yo:509px,509px,509px,824px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:213px,213px,213px,304px;h:233px,233px,233px,333px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:12;"
+							><img src="assets/cuadro.png" alt="" class="tp-rs-img" width="292" height="320" data-no-retina> 
+							</rs-layer><!--
+
+							--><rs-layer
+								id="slider-21-slide-78-layer-11" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="x:c;xo:0,0,0,-16px;yo:583px,583px,583px,580px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:50px,50px,50px,30px;h:84px,84px,84px,50px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:13;"
+							><img src="assets/flecha.png" alt="" class="tp-rs-img" width="28" height="47" data-no-retina> 
+							</rs-layer><!--
+
+							--><rs-layer
+								id="slider-21-slide-78-layer-12" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="xo:666px,666px,666px,184px;yo:773px,773px,773px,1198px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:215px,215px,215px,304px;h:236px,236px,236px,333px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:12;"
+							><img src="assets/AFICHE-PARA-INSTAGRAM-TEASER-1368x2048-1.png" alt="" class="tp-rs-img" width="292" height="320" data-no-retina> 
+							</rs-layer><!--
+
+							--><rs-layer
+								id="slider-21-slide-78-layer-13" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="x:c;xo:0,0,0,-10px;yo:839px,839px,839px,958px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:50px,50px,50px,30px;h:84px,84px,84px,50px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:13;"
+							><img src="assets/flecha.png" alt="" class="tp-rs-img" width="28" height="47" data-no-retina> 
+							</rs-layer><!--
+
+							--><rs-layer
+								id="slider-21-slide-78-layer-14" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="xo:1022px,1022px,1022px,569px;yo:547px,547px,547px,908px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:308px,308px,308px,299px;h:152px,152px,152px,148px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:14;"
+							><img src="assets/DEMON-SLAYER-19_30-HS-13.png" alt="" class="tp-rs-img" width="301" height="149" data-no-retina> 
+							</rs-layer><!--
+
+							--><rs-layer
+								id="slider-21-slide-78-layer-15" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="xo:1010px,1010px,1010px,571px;yo:813px,813px,813px,1264px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:252px,252px,252px,242px;h:154px,154px,154px,148px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:14;"
+							><img src="assets/EL-CONJURO-23_30-HS-16.png" alt="" class="tp-rs-img" width="244" height="149" data-no-retina> 
+							</rs-layer><!--
+
+							--><rs-layer
+								id="slider-21-slide-78-layer-16" 
+								data-type="image"
+								data-rsp_ch="on"
+								data-xy="x:c;yo:26px,26px,26px,142px;"
+								data-text="w:normal;s:20,20,20,9;l:0,0,0,12;"
+								data-dim="w:710px,710px,710px,794px;h:182px,182px,182px,204px;"
+								data-frame_999="o:0;st:w;"
+								style="z-index:15;"
+							><img src="assets/carteleria-titulo.png" alt="" class="tp-rs-img" width="830" height="213" data-no-retina> 
+							</rs-layer><!--
+-->						</rs-slide>
+					</rs-slides>
+				</rs-module>
+				<script>
+					
+				</script>
+<script>
+		if(typeof revslider_showDoubleJqueryError === "undefined") {function revslider_showDoubleJqueryError(sliderID) {console.log("You have some jquery.js library include that comes after the Slider Revolution files js inclusion.");console.log("To fix this, you can:");console.log("1. Set 'Module General Options' -> 'Advanced' -> 'jQuery & OutPut Filters' -> 'Put JS to Body' to on");console.log("2. Find the double jQuery.js inclusion and remove it");return "Double Included jQuery Library";}}
+</script>
+			</rs-module-wrap>
+			<!-- END REVOLUTION SLIDER -->
+
+				<script>
+					var	tpj = jQuery;
+					if(window.RS_MODULES === undefined) window.RS_MODULES = {};
+					if(RS_MODULES.modules === undefined) RS_MODULES.modules = {};
+					RS_MODULES.modules["revslider211"] = {once: RS_MODULES.modules["revslider211"]!==undefined ? RS_MODULES.modules["revslider211"].once : undefined, init:function() {
+						window.revapi21 = window.revapi21===undefined || window.revapi21===null || window.revapi21.length===0  ? document.getElementById("rev_slider_21_1") : window.revapi21;
+						if(window.revapi21 === null || window.revapi21 === undefined || window.revapi21.length==0) { window.revapi21initTry = window.revapi21initTry ===undefined ? 0 : window.revapi21initTry+1; if (window.revapi21initTry<20) requestAnimationFrame(function() {RS_MODULES.modules["revslider211"].init()}); return;}
+						window.revapi21 = jQuery(window.revapi21);
+						if(window.revapi21.revolution==undefined){ revslider_showDoubleJqueryError("rev_slider_21_1"); return;}
+						revapi21.revolutionInit({
+								revapi:"revapi21",
+								DPR:"dpr",
+								sliderLayout:"fullscreen",
+								visibilityLevels:"1240,1240,1240,480",
+								gridwidth:"1920,1920,1920,1080",
+								gridheight:"1080,1080,1080,1920",
+								perspective:600,
+								perspectiveType:"global",
+								editorheight:"1080,576,1920,1920",
+								responsiveLevels:"1240,1240,1240,480",
+								progressBar:{disableProgressBar:true},
+								navigation: {
+									onHoverStop:false
+								},
+								viewPort: {
+									global:false,
+									globalDist:"-200px",
+									enable:false
+								},
+								fallbacks: {
+									allowHTML5AutoPlayOnAndroid:true
+								},
+						});
+						
+					}} // End of RevInitScript
+					if (window.RS_MODULES.checkMinimal!==undefined) { window.RS_MODULES.checkMinimal();};
+				</script>
+
+
+
+		</body>
+				</html>
+		
